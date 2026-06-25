@@ -1,22 +1,36 @@
-import logo from './logo.svg';
 import './App.css';
 
 function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+        
+        <main>
+        
+        <h1>Meu primeiro react</h1>
+
+
+        <h6>Everton Matheus de Borba</h6>
+        <p>Desenvolvimento de Sistemas</p>
+        <p>Guaramirim - Santa Catarina</p>
+        <br></br>
+        <p>Estudo na Escola <strong>CEDUP Perfeito Manoel de Aguiar<strong></strong></strong></p>
+        
+        
+        <div>
+        <br></br>
+        <p>Meus Objetivos: 
+          <br></br>Alcançar o sucesso na área de tecnologia
+          <br></br>Me especializar futuramente na area e conseguir um bom emprego 
+          <br></br>Ter com quem compartilhar conhecimento.</p>
+      <br></br>
+      </div>
+
+      <p><p>Com o curso eu desejaria 
+          <br></br>Ter meu proprio negócio na área de tecnologia
+          <br></br>Poder ajudar as pessoas com meu conhecimento.</p></p>
+      </main>
+       
       </header>
     </div>
   );
